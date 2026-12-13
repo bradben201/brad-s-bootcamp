@@ -1,8 +1,9 @@
-
+	/* styles every paragraph of the website*/
 	 p {
 	    color: white;
 	    line-height:1.7;
 	}
+
          body {
             background-color: #101820;
             font-family: Arial, sans-serif;
@@ -18,6 +19,7 @@
             border-bottom: 3px solid #A3E635;
         }
 
+	/* styles every h1 included in the website*/
         h1 {
             color: #A3E635;
             text-align: center;
@@ -25,17 +27,21 @@
             margin-bottom: 5px;
         }
 
+	/* styles every h2 included in the website*/
         h2 {
             color: #A3E635;
         }
 
+	/* styles every h3 included in the website*/
         h3 {
             color: #D9F99D;
         }
 
+	/* styles every h5 included in the website' */
 	h5 {
 	    color: #A3E635;
-	}
+	} 
+
         nav {
             background-color: #263640;
             padding: 18px;
@@ -44,6 +50,7 @@
             top: 0;
         }
 
+	/*Styles the navigation links*/
         nav a {
 	    display: inline-block;
 	    font-size:17px;
@@ -86,7 +93,7 @@
             padding: 30px;
             margin: 25px;
             border-radius: 12px;
-            border: 1px solid #40502D;
+            border: 1px solid orange;
         }
 
         .maps {
@@ -181,14 +188,27 @@
                 margin: 5px;
             }
 
+
+	/* Controls the main content width*/
         .container {
                 padding: 10px;
         }
 
+	/* Styles each content section*/
         .section {
                 padding: 15px;
         }
+	a:focus-visible {
+		outline:3px solid orange;
+		outline-offset:4px;
+	}
+}
+	.table-container{
+		overflow-x: auto
+	}
 
+
+	/* Styles the loadout profile cards*/
         .loadout-card {
    		 background-color: #222;
     		color: white;
@@ -198,5 +218,9 @@
     		border-radius: 10px;
 	}
 
-
-
+	.map-tip {
+		background-color: #263640;
+		border-left: 4px solid orange;
+		padding: 15px;
+		margin-top: 15px;
+	}

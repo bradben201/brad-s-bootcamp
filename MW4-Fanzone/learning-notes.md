@@ -22,3 +22,26 @@
 - colspan makes a table cell cover multiple columns.
 - The images folder stores images used by the website.
 - The path images/icon.png connects the HTML pages to the favicon.
+
+# New Problems and Fixes
+
+1. Problem: Loadout cards only appeared styled on small screens.
+   Fix: Moved the ".loadout-card" rule outside the media query.
+
+2. Problem: The wrong navigation link was highlighted.
+   Fix: Added the "active" class to the correct page link.
+
+3. Problem: The Game Mode Groups table had incorrect container placement.
+   Fix: Moved the "table-container" div outside the table.
+
+/*Weekend Summary*/
+
+# Three things I improved:
+
+- Fixed the website navigation and CSS.
+- Added a fourth loadout and map tips.
+- Improved the results table and feedback form.
+
+# One thing I learned:
+
+- HTML comments explain the purpose of different sections of code.
