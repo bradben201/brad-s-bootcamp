@@ -1,4 +1,4 @@
-	/* styles every paragraph of the website*/
+	/* Sets the colour and spacing of paragraphs across the website */
 	 p {
 	    color: white;
 	    line-height:1.7;
@@ -50,17 +50,32 @@
             top: 0;
         }
 
-	/*Styles the navigation links*/
+	/* Controls the appearance and spacing of navigation links */
         nav a {
-	    display: inline-block;
-	    font-size:17px;
-	    padding: 10px 20px;
+			display: inline-block;
+			font-size:17px;
+			padding: 10px 20px;
             color: lightblue;
             text-decoration: none;
             margin: 12px;
             font-weight: bold;
         }
+	
+	/* Highlights the current page */
+		nav a.active {
+			color: #A3E635;
+			text-decoration: underline;
+		}
+	/* Colours for the results table. */
+		.win {
+			color: lightgreen;
+			font-weight: bold;
+		}
 
+		.loss {
+			color: #FFB4A2;
+			font-weight: bold;
+		}
         nav a:hover {
             color: #A3E635;
         }
@@ -112,7 +127,7 @@
         }
 
         img {
-	/*fixed the missing semicolon in image styling*/
+	/* Adds smooth transitions to images when their appearance changes */
 	    transition: 0.3s;
             width: 300px;
             max-width: 100%;
@@ -180,6 +195,11 @@
         hr {
             border: 1px solid olive;
         }
+		
+		a:focus-visible {
+		outline:3px solid orange;
+		outline-offset:4px;
+		}
 
         @media (max-width: 600px) {
 
@@ -198,13 +218,10 @@
         .section {
                 padding: 15px;
         }
-	a:focus-visible {
-		outline:3px solid orange;
-		outline-offset:4px;
-	}
+	
 }
 	.table-container{
-		overflow-x: auto
+		overflow-x: auto;
 	}
 
 
@@ -224,3 +241,11 @@
 		padding: 15px;
 		margin-top: 15px;
 	}
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 120px;
+}
+
+section[id] {
+    scroll-margin-top: 120px;
+}
